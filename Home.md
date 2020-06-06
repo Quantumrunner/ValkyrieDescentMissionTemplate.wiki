@@ -60,7 +60,7 @@ This event should be called when the heroes win the mission.
 This event should be called when the heroes lose the mission.
 
 ### [EventNoMorale]
-This event is executed when the heroes have less than 0 morale. Afterwards the [[EventDefeat]](#[EventDefeat]) is called.
+This event is executed when the heroes have less than 0 morale. Afterwards the [[EventDefeat]](#EventDefeat) is called.
 
 ### [EventEndEncounter]
 This event ends the current mission and goes to the mission review screen. This event is a followup event of the [[EventVictory]](#[EventVictory]) and [[EventDefeat]](#[EventDefeat]) events.
