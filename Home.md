@@ -9,7 +9,7 @@ For basic information how to create content for Valkyrie please check the [Valky
 
 # How to use the template
 
-To use the template you need to download it and copy the DescentMissionTemplate-folder to C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor. Then all template files will appear in the template Valkyrie editor (see image below).
+To use the template you need to download it and copy the `DescentMissionTemplate`-folder to `C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor`. Then all template files will appear in the template Valkyrie editor (see image below).
 
 ![](./Images/QuestEditor.png)
 
