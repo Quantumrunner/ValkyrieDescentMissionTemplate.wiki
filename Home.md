@@ -11,10 +11,11 @@ For basic information how to create content for Valkyrie please check the [Valky
 
 To use the template you need to download it and copy the DescentMissionTemplate-folder to C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor. Then all template files will appear in the template Valkyrie editor (see image below).
 
+![QuestEditor.png](.\Images\QuestEditor.png)
+
 ## Road to legend mission setup
 
 At the page [[Mission Setup|Mission Setup]] you can find descriptions how a the setup of a _"Road to legend"_-like Descent mission normaly works.
 
 ## Template Events
 At the page [[Events|Events]] you can find descriptions for all events of the template.
-
