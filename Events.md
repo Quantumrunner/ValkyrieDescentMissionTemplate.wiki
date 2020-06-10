@@ -1,6 +1,6 @@
 # Events
 
-The following page describes all events used in the template in the `events.ini`-File.
+The following page describes all events used in the template in the [events.ini](https://github.com/Quantumrunner/ValkyrieDescentMissionTemplate/blob/master/DescentMissionTemplate/events.ini)-File.
 
 ## [EventStart]
 
