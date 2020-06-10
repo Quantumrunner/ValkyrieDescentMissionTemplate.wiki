@@ -1,6 +1,6 @@
 # Events
 
-The following page describes all events of the `events.ini`-File of the template.
+The following page describes all events used in the template in the `events.ini`-File.
 
 ## [EventStart]
 
