@@ -8,8 +8,9 @@ If you want to create a campaign with multiple missions please check the [Valkyr
 For basic information how to create content for Valkyrie please check the [Valkyrie Wiki](https://github.com/NPBruce/valkyrie/wiki) or [this](https://www.youtube.com/watch?v=9X4OnSGBMlU&list=PLgmcMsrBEt8lA67zaVoUvi4wym-7vZYH_) video series.
 
 # How to use the template
-
-To use the template you need to download it and copy the `DescentMissionTemplate`-folder to `C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor`. Then all template files will appear in the template Valkyrie editor (see image below).
+1. To use the template you need to download it and copy the `DescentMissionTemplate`-folder to `C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor`. 
+2. Afterwards rename the folder to a name of your choice. This is important for publishing the template later.
+3. Then all template files will appear in the template Valkyrie "Quest Editor"-menu (see image below).
 
 ![](./Images/QuestEditor.png)
 
