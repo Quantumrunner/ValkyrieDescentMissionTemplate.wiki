@@ -12,8 +12,8 @@ A road to legend mission always has the following events:
 
 Afterwards there are two events which occur at beginning and the end of each encounter:
 
-1. Round Start
-2. Round End
+1. **Round Start**
+2. **Round End**
 
 Those two events are needed for triggering other events like additional monster spawns, [Perils](https://github.com/Quantumrunner/ValkyrieDescentMissionTemplate/wiki/Events#perils) or other quest logic.
 
