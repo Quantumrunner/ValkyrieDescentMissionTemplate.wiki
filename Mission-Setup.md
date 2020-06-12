@@ -16,3 +16,5 @@ Afterwards there are two events which occur at beginning and the end of each enc
 2. Round End
 
 Those two events are needed for triggering other events like additional monster spawns, [Perils](https://github.com/Quantumrunner/ValkyrieDescentMissionTemplate/wiki/Events#perils) or other quest logic.
+
+Furthermore some special events should occur when the heroes win or lose (**Victory/Defeat**) the encounter. Furthermore a special event should be called when the heroes morale reaches a value lower than 0 (**Morale**).
