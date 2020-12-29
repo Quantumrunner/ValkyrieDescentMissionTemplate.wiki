@@ -1,3 +1,7 @@
+# Naming conventions
+
+The following naming conventions have been set by the Road to legend app.
+
 # Table of contents
 
 <!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
@@ -19,10 +23,6 @@
     - [Villager token](#villager-token)
 
 <!-- /code_chunk_output -->
-
-# Naming conventions
-
-The following naming conventions have been set by the Road to legend app.
 
 # Door events
 When using doors which can be opened using a **Open door** action the following texts should be used for the door itself and its buttons:
