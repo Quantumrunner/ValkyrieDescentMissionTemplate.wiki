@@ -3,7 +3,7 @@
 A road to legend mission always has the following events:
 
 1. **Start**: This events starts the mission and contains important variables.
-2. **Setup tiles**: This events tells the players which tiles and tokens they need for the current mission.
+2. **Setup tiles**: This events tells the players which tiles and tokens they need for the current mission. The first time you use such an event also let the heroes place their figures (e.g. _Place the heroes at the entrance_).
 3. **Introduction**: This event contains story introduction texts for the current mission.
 4. **Place Tiles 1**: This events tells the players which tiles should be placed first.
 5. **Spawn monsters 1**: This event spawns at pre defined positions.
