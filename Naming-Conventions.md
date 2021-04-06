@@ -68,6 +68,8 @@ There are some special tokens which can be reused in each mission.
 ![](./Images/VillagerToken.png)
 
 # Common terms
+The following table contains common terms used in the Road to Legend app.
+
 |English|German
 |--|--|
 | as shown.    |, wie abgebildet
