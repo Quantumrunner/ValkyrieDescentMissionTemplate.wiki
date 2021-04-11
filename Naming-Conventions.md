@@ -41,7 +41,7 @@ Naming conventions for tiles and tokens are important because the make it easier
 
 When using tiles always write the letters in capital letters e.g:
 
-_Place 21B as shown._
+_Place 21B as indicated._
 
 ## Special Tiles
 There are some special tiles which can be reused in each mission.
@@ -72,7 +72,7 @@ The following table contains common terms used in the Road to Legend app.
 
 | English                                                                           | Spanish                                                                                        | German                                                                                                                             |
 |-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| as shown.                                                                         | como se indica.                                                                                | , wie abgebildet                                                                                                                   |
+| as indicated.                                                                         | como se indica.                                                                                | , wie abgebildet                                                                                                                   |
 | ignoring group limits.                                                            | ignorando el límite de monstruos.                                                              | (Gruppengröße einhalten)                                                                                                           |
 | place 1 search token on                                                           | Coloca una ficha de búsqueda en                                                                | Platziert 1 Suchmarker auf                                                                                                         |
 | search token                                                                      | ficha de búsqueda                                                                              | Suchmarker                                                                                                                         |
@@ -186,7 +186,7 @@ The following table contains common terms used in the Road to Legend app.
 | Spot the adjacent hero with the lowest {knowledge}                                | Divisa al héroe adyacente con menos {knowledge}                                                | Sichte den nächsten Helden zu mit der niedrigsten {knowledge}                                                                      |
 | Spot the adjacent hero with the highest {knowledge}                               | Divisa al héroe adyacente con más {knowledge}                                                  | Sichte den nächsten Helden zu mit der höchstem {knowledge}                                                                         |
 | You find 10 gold                                                                  | Encuentras 10 de oro                                                                           | Ihr findet 10 Gold                                                                                                                 |
-| Place 1 door as shown                                                             | Coloca una puerta como se indica                                                               | Platziert eine Tür, wie abgebildet                                                                                                 |
+| Place 1 door as indicated                                                             | Coloca una puerta como se indica                                                               | Platziert eine Tür, wie abgebildet                                                                                                 |
 | Flesh Moulder                                                                     | Moldeador de la carne                                                                          | Sarkomant                                                                                                                          |
 | Flesh Moulders                                                                    | Moldeadores de la carne                                                                        | Sarkomanten                                                                                                                        |
 | Merriod                                                                           | Merriod                                                                                        | Merriod                                                                                                                            |
