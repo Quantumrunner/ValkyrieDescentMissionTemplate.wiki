@@ -8,8 +8,8 @@ The following naming conventions have been set by the Road to legend app.
 
 <!-- code_chunk_output -->
 
-- [Table of contents](#table-of-contents)
 - [Naming conventions](#naming-conventions)
+- [Table of contents](#table-of-contents)
 - [Door events](#door-events)
 - [Tiles and tokens](#tiles-and-tokens)
     - [General naming](#general-naming)
@@ -21,6 +21,7 @@ The following naming conventions have been set by the Road to legend app.
     - [Search Token](#search-token)
     - [Objective token](#objective-token)
     - [Villager token](#villager-token)
+- [Common terms](#common-terms)
 
 <!-- /code_chunk_output -->
 
