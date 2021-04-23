@@ -69,7 +69,7 @@ There are some special tokens which can be reused in each mission.
 ![](./Images/VillagerToken.png)
 
 # Common terms
-The following table contains common terms used in the Road to Legend app. For more information how to translate a scenario in Valkyrie see the [official wiki](https://github.com/NPBruce/valkyrie/wiki/Translations).
+The following table contains common terms used in the Road to Legend app. For more information how to translate a scenario in Valkyrie see the [official wiki](https://github.com/NPBruce/valkyrie/wiki/Translations#scenariosquests).
 
 | English                                                                           | Spanish                                                                                        | French                                                                                                                | German                                                                                                                             |
 |-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
