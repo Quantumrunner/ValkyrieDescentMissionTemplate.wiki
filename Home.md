@@ -19,8 +19,9 @@ Localization.Spanish.txt
 ```
 
 and set the default language accordingly:
-
-`defaultlanguage=German`
+e.g. 
+`defaultlanguage=German` for German default language or 
+`defaultlanguage=spanish` for Spanish default language or 
 
 
 3. Afterwards rename the folder to a name of your choice. **This is important for publishing the template later.**
