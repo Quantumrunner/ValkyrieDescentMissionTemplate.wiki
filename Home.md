@@ -11,10 +11,12 @@ For basic information how to create content for Valkyrie please check the [Valky
 1. To use the template you need to download it and copy the `DescentMissionTemplate`-folder to `C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor`.
 2. Afterwards you need to select the available languages for your scenario by editing the following lines in `quest.ini` just add or remove the languages you plan to enable for you scenario:
 
-`[QuestText]`
-`Localization.English.txt`
-`Localization.German.txt`
-`Localization.Spanish.txt`
+```
+[QuestText]
+Localization.English.txt
+Localization.German.txt
+Localization.Spanish.txt
+```
 
 and set the default language accordingly:
 
